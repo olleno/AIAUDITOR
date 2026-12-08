@@ -432,6 +432,54 @@
    "publicera_efter": "2027-01-05T16:00:00+00:00",
    "video": "https://aiauditor.se/media/2026-12-aiauditor-01/film.mp4",
    "text": "Skoasken, chatten, paragrafen och kontoutdraget. Fyra sidor om verifikationen.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #verifikation #förening"
+  },
+  {
+   "id": "2026-12-kansliet-02",
+   "kanal": "instagram",
+   "konto": "kansliet",
+   "godkand": false,
+   "publicera_efter": "2027-01-09T07:00:00+00:00",
+   "bilder": [
+    "https://aiauditor.se/media/2026-12-kansliet-02/sida-01.jpg",
+    "https://aiauditor.se/media/2026-12-kansliet-02/sida-02.jpg",
+    "https://aiauditor.se/media/2026-12-kansliet-02/sida-03.jpg",
+    "https://aiauditor.se/media/2026-12-kansliet-02/sida-04.jpg"
+   ],
+   "text": "Arrendet förfaller i oktober. Eller var det november?\n\nKansliet håller registret över arrendeavtalen, förbereder avierna och bokför betalningarna. Styrelsen godkänner innan något skickas. Uppgifterna förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #arrende"
+  },
+  {
+   "id": "2026-12-kansliet-02-film",
+   "kanal": "instagram",
+   "konto": "kansliet",
+   "typ": "reel",
+   "godkand": false,
+   "publicera_efter": "2027-01-12T16:00:00+00:00",
+   "video": "https://aiauditor.se/media/2026-12-kansliet-02/film.mp4",
+   "text": "Pärmen, avin, styrelsemötet och stämpeln. Fyra sidor om arrendeavierna.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #arrende"
+  },
+  {
+   "id": "2026-12-aiauditor-02",
+   "kanal": "instagram",
+   "konto": "aiauditor",
+   "godkand": false,
+   "publicera_efter": "2027-01-09T07:00:00+00:00",
+   "bilder": [
+    "https://aiauditor.se/media/2026-12-aiauditor-02/sida-01.jpg",
+    "https://aiauditor.se/media/2026-12-aiauditor-02/sida-02.jpg",
+    "https://aiauditor.se/media/2026-12-aiauditor-02/sida-03.jpg",
+    "https://aiauditor.se/media/2026-12-aiauditor-02/sida-04.jpg"
+   ],
+   "text": "Ingen kontroll utan källa. Helst en paragraf.\n\nVarje kontroll bygger på en lag, ett allmänt råd eller en vägledning. De 23 källorna bevakas varje natt, och kontrollerna ändras för hand efter genomgång. Källorna finns på aiauditor.se/kallor.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #lagrum #förening"
+  },
+  {
+   "id": "2026-12-aiauditor-02-film",
+   "kanal": "instagram",
+   "konto": "aiauditor",
+   "typ": "reel",
+   "godkand": false,
+   "publicera_efter": "2027-01-12T16:00:00+00:00",
+   "video": "https://aiauditor.se/media/2026-12-aiauditor-02/film.mp4",
+   "text": "Lapp, paragraf och stämpel. Fyra sidor om hur kontrollerna hålls aktuella.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #lagrum #förening"
   }
  ]
 }
