@@ -1,485 +1,533 @@
 {
- "om": "Kön för Kansliets och AI Auditors utläggare. Inget publiceras utan godkand: true.",
- "inlagg": [
-  {
-   "id": "2026-10-kansliet-01",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": true,
-   "publicera_efter": "2026-10-10T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-10-kansliet-01/sida-01.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-01/sida-02.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-01/sida-03.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-01/sida-04.jpg"
-   ],
-   "text": "Varje förening har en pärm som bara en person förstår. Och den personen har alltid flyttplaner.\n\nKansliet tar hand om medlemsregister, avgifter, avisering och bokföring. Styrelsen godkänner med ett klick. Resten sköter vi.\n\nMejla kansliet@nordwikpartners.se så berättar vi mer.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-10-kansliet-01-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "typ": "reel",
-   "godkand": true,
-   "publicera_efter": "2026-10-13T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-10-kansliet-01/film.mp4",
-   "text": "Pärmen, stämman, lappen och lagen. Fyra skäl att låta någon annan sköta föreningens pappersarbete.\n\nkansliet@nordwikpartners.se\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-10-aiauditor-01",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": true,
-   "publicera_efter": "2026-10-11T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-10-aiauditor-01/sida-01.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-01/sida-02.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-01/sida-03.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-01/sida-04.jpg"
-   ],
-   "text": "Revisorn kommer i maj. Du kan granska bokföringen redan i kväll.\n\nLadda upp SIE-filen på aiauditor.se. Varje kontroll har sitt lagrum, och filen läses av din egen webbläsare. Den skickas ingenstans. Gratis och utan konto.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-10-aiauditor-01-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "typ": "reel",
-   "godkand": true,
-   "publicera_efter": "2026-10-14T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-10-aiauditor-01/film.mp4",
-   "text": "Revisorn, kvittot, kassören och stämpeln. Granska bokföringen innan någon annan gör det.\n\naiauditor.se\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-10-kansliet-02",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": false,
-   "publicera_efter": "2026-11-28T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-10-kansliet-02/sida-01.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-02/sida-02.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-02/sida-03.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-02/sida-04.jpg"
-   ],
-   "text": "Excel-arket som bara en person förstår är ingen plan.\n\nKansliet för medlemsregistret, skickar avierna, bokför betalningarna och påminner den som glömt. Styrelsen godkänner. Data hålls inom EU, med backup.\n\nMejla kansliet@nordwikpartners.se.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-10-kansliet-02-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-12-01T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-10-kansliet-02/film.mp4",
-   "text": "Arket, registret, årshjulet och överlämningen. Fyra sidor om att slippa göra det på kvällstid.\n\nkansliet@nordwikpartners.se\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-10-aiauditor-02",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": false,
-   "publicera_efter": "2026-11-28T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-10-aiauditor-02/sida-01.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-02/sida-02.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-02/sida-03.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-02/sida-04.jpg"
-   ],
-   "text": "Banken har sällan fel. Jämför saldona för samma datum. En differens kan bero på en glömd betalning, ett fel datum eller en dubbelbokning. Räkna ut differensen och börja leta efter en post som är lika stor, eller flera som tillsammans blir det.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-10-aiauditor-02-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-12-01T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-10-aiauditor-02/film.mp4",
-   "text": "Banken, boken, differensen och verifikatet. Titta själv före revisorn.\n\naiauditor.se\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-10-kansliet-03",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": false,
-   "publicera_efter": "2026-12-05T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-10-kansliet-03/sida-01.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-03/sida-02.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-03/sida-03.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-03/sida-04.jpg"
-   ],
-   "text": "För samfällighetsföreningar: styrelsen kallar till stämman, och i kallelsen ska ärendena anges (47 § lagen om förvaltning av samfälligheter, 1973:1150). Protokollet ska hållas tillgängligt för medlemmarna senast två veckor efter stämman (50 §). Hur och när kallelsen ska ske står i stadgarna.\n\nKansliet håller ordning på register, avgifter och bokföring, så att styrelsen kan lägga kvällen på stämman.\n\nMejla kansliet@nordwikpartners.se.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-10-kansliet-03-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-12-08T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-10-kansliet-03/film.mp4",
-   "text": "Brevlådan, kallelsen, protokollet och pärmen. Fyra sidor om årsstämman.\n\nkansliet@nordwikpartners.se\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-10-aiauditor-03",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": false,
-   "publicera_efter": "2026-12-05T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-10-aiauditor-03/sida-01.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-03/sida-02.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-03/sida-03.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-03/sida-04.jpg"
-   ],
-   "text": "Varje affärshändelse ska ha en verifikation (5 kap. 6 § bokföringslagen). Den ska ange datum, vad affärshändelsen avser, belopp och motpart (5 kap. 7 §). Saknas en uppgift är det ett fel som är bäst att hitta själv. Granskningen ersätter inte revisorn.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-10-aiauditor-03-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-12-08T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-10-aiauditor-03/film.mp4",
-   "text": "Lappen, kvittot, lagen och luckan. Granska bokföringen innan revisorn gör det.\n\naiauditor.se\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-10-kansliet-04",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": false,
-   "bilder": [
-    "https://aiauditor.se/media/2026-10-kansliet-04/sida-01.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-04/sida-02.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-04/sida-03.jpg",
-    "https://aiauditor.se/media/2026-10-kansliet-04/sida-04.jpg"
-   ],
-   "publicera_efter": "2026-12-12T07:00:00+00:00",
-   "text": "Många kassörer gör det här på kvällstid. Då är telefonen sällan det man vill höra.\n\nKansliet svarar på mejl. Registret, avgifterna, aviseringen och bokföringen sköter vi, och styrelsen godkänner. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-10-kansliet-04-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": false,
-   "typ": "reel",
-   "video": "https://aiauditor.se/media/2026-10-kansliet-04/film.mp4",
-   "publicera_efter": "2026-12-15T16:00:00+00:00",
-   "text": "Middagen, registret, lappen och mejlen. Fyra sidor om att slippa telefonen på kvällen.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-10-aiauditor-04",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": false,
-   "bilder": [
-    "https://aiauditor.se/media/2026-10-aiauditor-04/sida-01.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-04/sida-02.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-04/sida-03.jpg",
-    "https://aiauditor.se/media/2026-10-aiauditor-04/sida-04.jpg"
-   ],
-   "publicera_efter": "2026-12-12T07:00:00+00:00",
-   "text": "Räkenskapsinformation ska bevaras fram till och med det sjunde året efter det kalenderår då räkenskapsåret avslutades (7 kap. 2 § bokföringslagen). Det är huvudregeln för den som är bokföringsskyldig, och särskilda regler kan gälla. Ett räkenskapsår som följer kalenderåret och avslutades 2019 ska alltså sparas till och med 2026.\n\nBokföringen i SIE-filen kan granskas redan i kväll på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-10-aiauditor-04-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": false,
-   "typ": "reel",
-   "video": "https://aiauditor.se/media/2026-10-aiauditor-04/film.mp4",
-   "publicera_efter": "2026-12-15T16:00:00+00:00",
-   "text": "Kartongen, listan, stämpeln och lappen. Räkna ut hur länge kvittona ska sparas.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-11-kansliet-01",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": false,
-   "publicera_efter": "2026-11-21T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-11-kansliet-01/sida-01.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-01/sida-02.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-01/sida-03.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-01/sida-04.jpg"
-   ],
-   "text": "Styrelsen bestämmer. Kansliet förbereder avier, påminnelser och bokföring, och styrelsen godkänner.\n\nFöreningens uppgifter förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-11-kansliet-01-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-11-24T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-11-kansliet-01/film.mp4",
-   "text": "Beslutet, kvittot, stämpeln och EU. Fyra sidor om vem som bestämmer.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-11-aiauditor-01",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": false,
-   "publicera_efter": "2026-11-21T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-11-aiauditor-01/sida-01.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-01/sida-02.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-01/sida-03.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-01/sida-04.jpg"
-   ],
-   "text": "Bokföringsnämnden har beslutat ändringar i BFNAR 2017:3 Årsbokslut (juni 2026). De gäller första gången för räkenskapsår som inleds efter den 31 december 2026. Bland annat höjs gränsbeloppet för periodisering till 7 000 kr (punkt 2.4). Kontrollera i regelverket vad som gäller er verksamhet.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-11-aiauditor-01-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-11-24T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-11-aiauditor-01/film.mp4",
-   "text": "Beslutet, gränsen, kassören och stämpeln. Regeln ändras 2027.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-11-kansliet-02",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": true,
-   "publicera_efter": "2026-11-14T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-11-kansliet-02/sida-01.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-02/sida-02.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-02/sida-03.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-02/sida-04.jpg"
-   ],
-   "text": "Avierna ska inte vara en kvällssyssla.\n\nKansliet förbereder avierna ur medlemsregistret. Styrelsen godkänner, vi skickar dem och bokför betalningarna. Den som glömt får en påminnelse, också den efter styrelsens godkännande. Föreningens uppgifter förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-11-kansliet-02-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": true,
-   "typ": "reel",
-   "publicera_efter": "2026-11-17T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-11-kansliet-02/film.mp4",
-   "text": "Pärmen, dagordningen, chatten och stämpeln. Så går en avi till hos Kansliet.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-11-aiauditor-02",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": true,
-   "publicera_efter": "2026-11-14T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-11-aiauditor-02/sida-01.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-02/sida-02.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-02/sida-03.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-02/sida-04.jpg"
-   ],
-   "text": "Kontanta in- och utbetalningar ska bokföras senast påföljande arbetsdag (5 kap. 2 § första stycket bokföringslagen). Kassakontot är 1910: ligger bokföringsdatumet långt efter kvittots datum?\n\nEtt företag vars årliga nettoomsättning normalt är högst tre miljoner kronor får dröja med att bokföra affärshändelserna tills betalning sker (tredje stycket). Kontrollera vad som gäller er.\n\nAI Auditor visar kassaposter som bokförts mer än tre dagar efter betalningen. Ladda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-11-aiauditor-02-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": true,
-   "typ": "reel",
-   "publicera_efter": "2026-11-17T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-11-aiauditor-02/film.mp4",
-   "text": "Kassan, lappen, kvittot och lagrummet. Nästa arbetsdag, inte nästa kvartal.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-11-kansliet-03",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": false,
-   "publicera_efter": "2026-12-19T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-11-kansliet-03/sida-01.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-03/sida-02.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-03/sida-03.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-03/sida-04.jpg"
-   ],
-   "text": "Lagen ändrades i somras. Ingen skickade kort.\n\nSamfällighetslagen (1973:1150) ändrades genom SFS 2026:846, i kraft den 2 juli 2026. Styrelsen beslutar. Kansliet förbereder register, avier, bokföring och handlingar. Föreningens uppgifter förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-11-kansliet-03-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-12-22T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-11-kansliet-03/film.mp4",
-   "text": "Lagen, lappen, kvittot och styrelsen. Fyra sidor om en lagändring i somras.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-11-aiauditor-03",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": false,
-   "publicera_efter": "2026-12-19T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-11-aiauditor-03/sida-01.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-03/sida-02.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-03/sida-03.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-03/sida-04.jpg"
-   ],
-   "text": "Nytt namn på dörren, men än så länge bara ett förslag.\n\nDen 13 november kom ett förslag om att Bokföringsnämnden blir en del av Revisorsinspektionen den 1 januari 2027. Uppgifterna ska vara oförändrade. Det är ett förslag, inte beslutad lag (källa: FAR Online, 13 nov 2026).\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-11-aiauditor-03-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-12-22T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-11-aiauditor-03/film.mp4",
-   "text": "Förslaget, chatten, dagordningen och stämpeln. Ett förslag är inte en regel.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-11-kansliet-04",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": false,
-   "publicera_efter": "2026-12-26T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-11-kansliet-04/sida-01.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-04/sida-02.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-04/sida-03.jpg",
-    "https://aiauditor.se/media/2026-11-kansliet-04/sida-04.jpg"
-   ],
-   "text": "Pärmen går i pension. Kaffet stannar.\n\nKansliet samlar föreningens register, avgifter, avisering, arrenden och bokföring på ett ställe. Uppgifterna förvaras inom EU, med backup. Styrelsen beslutar, Kansliet gör resten. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-11-kansliet-04-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-12-29T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-11-kansliet-04/film.mp4",
-   "text": "Pärmen, chatten, stämpeln och styrelsen. Fyra sidor om vart handlingarna tar vägen.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-11-aiauditor-04",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": false,
-   "publicera_efter": "2026-12-26T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-11-aiauditor-04/sida-01.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-04/sida-02.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-04/sida-03.jpg",
-    "https://aiauditor.se/media/2026-11-aiauditor-04/sida-04.jpg"
-   ],
-   "text": "Tre minuter i dag. Eller en helg i februari.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen stämmer av bokföringen mot bank, skattekonto, moms och bokslut. Den ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-11-aiauditor-04-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2026-12-29T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-11-aiauditor-04/film.mp4",
-   "text": "Tre minuter, ett kvitto, en lapp och revisorn. Kassan som stämde i går.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
-  },
-  {
-   "id": "2026-12-kansliet-01",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": false,
-   "publicera_efter": "2027-01-02T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-12-kansliet-01/sida-01.jpg",
-    "https://aiauditor.se/media/2026-12-kansliet-01/sida-02.jpg",
-    "https://aiauditor.se/media/2026-12-kansliet-01/sida-03.jpg",
-    "https://aiauditor.se/media/2026-12-kansliet-01/sida-04.jpg"
-   ],
-   "text": "Kallelsen. Hur många veckor egentligen?\n\nLag (1973:1150) om förvaltning av samfälligheter anger ingen fast kallelsetid. Stadgarna ska ange hur kallelsen sker och hur lång tid före stämman den senast ska skickas (28 § 9 p). Kallelsen ska ange de ärenden som ska behandlas (47 §). Styrelsen kallar. Kansliet håller i pappren. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-12-kansliet-01-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2027-01-05T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-12-kansliet-01/film.mp4",
-   "text": "Pärmen, paragrafen, dagordningen och lappen. Fyra sidor om kallelsen till stämman.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
-  },
-  {
-   "id": "2026-12-aiauditor-01",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": false,
-   "publicera_efter": "2027-01-02T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-12-aiauditor-01/sida-01.jpg",
-    "https://aiauditor.se/media/2026-12-aiauditor-01/sida-02.jpg",
-    "https://aiauditor.se/media/2026-12-aiauditor-01/sida-03.jpg",
-    "https://aiauditor.se/media/2026-12-aiauditor-01/sida-04.jpg"
-   ],
-   "text": "Kvittot i skoasken.\n\nFör varje affärshändelse ska det finnas en verifikation (BFL 5 kap. 6 §). Den ska bland annat ange när den sammanställts, när händelsen inträffade, vad den avser, belopp och motpart (5 kap. 7 §). Gäller dig som är bokföringsskyldig. Gå igenom kontoutdraget rad för rad och se att det finns ett underlag till varje händelse.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ser SIE-filen, inte dina underlag, och ersätter inte revisorn. Chatten i bilden är ett påhittat exempel.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #verifikation #förening"
-  },
-  {
-   "id": "2026-12-aiauditor-01-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2027-01-05T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-12-aiauditor-01/film.mp4",
-   "text": "Skoasken, chatten, paragrafen och kontoutdraget. Fyra sidor om verifikationen.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #verifikation #förening"
-  },
-  {
-   "id": "2026-12-kansliet-02",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "godkand": false,
-   "publicera_efter": "2027-01-09T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-12-kansliet-02/sida-01.jpg",
-    "https://aiauditor.se/media/2026-12-kansliet-02/sida-02.jpg",
-    "https://aiauditor.se/media/2026-12-kansliet-02/sida-03.jpg",
-    "https://aiauditor.se/media/2026-12-kansliet-02/sida-04.jpg"
-   ],
-   "text": "Arrendet förfaller i oktober. Eller var det november?\n\nKansliet håller registret över arrendeavtalen, förbereder avierna och bokför betalningarna. Styrelsen godkänner innan något skickas. Uppgifterna förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #arrende"
-  },
-  {
-   "id": "2026-12-kansliet-02-film",
-   "kanal": "instagram",
-   "konto": "kansliet",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2027-01-12T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-12-kansliet-02/film.mp4",
-   "text": "Pärmen, avin, styrelsemötet och stämpeln. Fyra sidor om arrendeavierna.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #arrende"
-  },
-  {
-   "id": "2026-12-aiauditor-02",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "godkand": false,
-   "publicera_efter": "2027-01-09T07:00:00+00:00",
-   "bilder": [
-    "https://aiauditor.se/media/2026-12-aiauditor-02/sida-01.jpg",
-    "https://aiauditor.se/media/2026-12-aiauditor-02/sida-02.jpg",
-    "https://aiauditor.se/media/2026-12-aiauditor-02/sida-03.jpg",
-    "https://aiauditor.se/media/2026-12-aiauditor-02/sida-04.jpg"
-   ],
-   "text": "Ingen kontroll utan källa. Helst en paragraf.\n\nVarje kontroll bygger på en lag, ett allmänt råd eller en vägledning. De 23 källorna bevakas varje natt, och kontrollerna ändras för hand efter genomgång. Källorna finns på aiauditor.se/kallor.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #lagrum #förening"
-  },
-  {
-   "id": "2026-12-aiauditor-02-film",
-   "kanal": "instagram",
-   "konto": "aiauditor",
-   "typ": "reel",
-   "godkand": false,
-   "publicera_efter": "2027-01-12T16:00:00+00:00",
-   "video": "https://aiauditor.se/media/2026-12-aiauditor-02/film.mp4",
-   "text": "Lapp, paragraf och stämpel. Fyra sidor om hur kontrollerna hålls aktuella.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #lagrum #förening"
-  }
- ]
+  "om": "Kön för Kansliets och AI Auditors utläggare. Inget publiceras utan godkand: true.",
+  "inlagg": [
+    {
+      "id": "2026-10-kansliet-01",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": true,
+      "publicera_efter": "2026-10-10T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-10-kansliet-01/sida-01.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-01/sida-02.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-01/sida-03.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-01/sida-04.jpg"
+      ],
+      "text": "Varje förening har en pärm som bara en person förstår. Och den personen har alltid flyttplaner.\n\nKansliet tar hand om medlemsregister, avgifter, avisering och bokföring. Styrelsen godkänner med ett klick. Resten sköter vi.\n\nMejla kansliet@nordwikpartners.se så berättar vi mer.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-10-kansliet-01-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "typ": "reel",
+      "godkand": true,
+      "publicera_efter": "2026-10-13T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-10-kansliet-01/film.mp4",
+      "text": "Pärmen, stämman, lappen och lagen. Fyra skäl att låta någon annan sköta föreningens pappersarbete.\n\nkansliet@nordwikpartners.se\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-10-aiauditor-01",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": true,
+      "publicera_efter": "2026-10-11T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-10-aiauditor-01/sida-01.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-01/sida-02.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-01/sida-03.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-01/sida-04.jpg"
+      ],
+      "text": "Revisorn kommer i maj. Du kan granska bokföringen redan i kväll.\n\nLadda upp SIE-filen på aiauditor.se. Varje kontroll har sitt lagrum, och filen läses av din egen webbläsare. Den skickas ingenstans. Gratis och utan konto.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-10-aiauditor-01-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "typ": "reel",
+      "godkand": true,
+      "publicera_efter": "2026-10-14T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-10-aiauditor-01/film.mp4",
+      "text": "Revisorn, kvittot, kassören och stämpeln. Granska bokföringen innan någon annan gör det.\n\naiauditor.se\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-10-kansliet-02",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "publicera_efter": "2026-11-28T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-10-kansliet-02/sida-01.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-02/sida-02.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-02/sida-03.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-02/sida-04.jpg"
+      ],
+      "text": "Excel-arket som bara en person förstår är ingen plan.\n\nKansliet för medlemsregistret, skickar avierna, bokför betalningarna och påminner den som glömt. Styrelsen godkänner. Data hålls inom EU, med backup.\n\nMejla kansliet@nordwikpartners.se.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-10-kansliet-02-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-12-01T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-10-kansliet-02/film.mp4",
+      "text": "Arket, registret, årshjulet och överlämningen. Fyra sidor om att slippa göra det på kvällstid.\n\nkansliet@nordwikpartners.se\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-10-aiauditor-02",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "publicera_efter": "2026-11-28T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-10-aiauditor-02/sida-01.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-02/sida-02.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-02/sida-03.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-02/sida-04.jpg"
+      ],
+      "text": "Banken har sällan fel. Jämför saldona för samma datum. En differens kan bero på en glömd betalning, ett fel datum eller en dubbelbokning. Räkna ut differensen och börja leta efter en post som är lika stor, eller flera som tillsammans blir det.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-10-aiauditor-02-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-12-01T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-10-aiauditor-02/film.mp4",
+      "text": "Banken, boken, differensen och verifikatet. Titta själv före revisorn.\n\naiauditor.se\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-10-kansliet-03",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "publicera_efter": "2026-12-05T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-10-kansliet-03/sida-01.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-03/sida-02.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-03/sida-03.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-03/sida-04.jpg"
+      ],
+      "text": "För samfällighetsföreningar: styrelsen kallar till stämman, och i kallelsen ska ärendena anges (47 § lagen om förvaltning av samfälligheter, 1973:1150). Protokollet ska hållas tillgängligt för medlemmarna senast två veckor efter stämman (50 §). Hur och när kallelsen ska ske står i stadgarna.\n\nKansliet håller ordning på register, avgifter och bokföring, så att styrelsen kan lägga kvällen på stämman.\n\nMejla kansliet@nordwikpartners.se.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-10-kansliet-03-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-12-08T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-10-kansliet-03/film.mp4",
+      "text": "Brevlådan, kallelsen, protokollet och pärmen. Fyra sidor om årsstämman.\n\nkansliet@nordwikpartners.se\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-10-aiauditor-03",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "publicera_efter": "2026-12-05T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-10-aiauditor-03/sida-01.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-03/sida-02.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-03/sida-03.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-03/sida-04.jpg"
+      ],
+      "text": "Varje affärshändelse ska ha en verifikation (5 kap. 6 § bokföringslagen). Den ska ange datum, vad affärshändelsen avser, belopp och motpart (5 kap. 7 §). Saknas en uppgift är det ett fel som är bäst att hitta själv. Granskningen ersätter inte revisorn.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-10-aiauditor-03-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-12-08T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-10-aiauditor-03/film.mp4",
+      "text": "Lappen, kvittot, lagen och luckan. Granska bokföringen innan revisorn gör det.\n\naiauditor.se\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-10-kansliet-04",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "bilder": [
+        "https://aiauditor.se/media/2026-10-kansliet-04/sida-01.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-04/sida-02.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-04/sida-03.jpg",
+        "https://aiauditor.se/media/2026-10-kansliet-04/sida-04.jpg"
+      ],
+      "publicera_efter": "2026-12-12T07:00:00+00:00",
+      "text": "Många kassörer gör det här på kvällstid. Då är telefonen sällan det man vill höra.\n\nKansliet svarar på mejl. Registret, avgifterna, aviseringen och bokföringen sköter vi, och styrelsen godkänner. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-10-kansliet-04-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "typ": "reel",
+      "video": "https://aiauditor.se/media/2026-10-kansliet-04/film.mp4",
+      "publicera_efter": "2026-12-15T16:00:00+00:00",
+      "text": "Middagen, registret, lappen och mejlen. Fyra sidor om att slippa telefonen på kvällen.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-10-aiauditor-04",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "bilder": [
+        "https://aiauditor.se/media/2026-10-aiauditor-04/sida-01.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-04/sida-02.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-04/sida-03.jpg",
+        "https://aiauditor.se/media/2026-10-aiauditor-04/sida-04.jpg"
+      ],
+      "publicera_efter": "2026-12-12T07:00:00+00:00",
+      "text": "Räkenskapsinformation ska bevaras fram till och med det sjunde året efter det kalenderår då räkenskapsåret avslutades (7 kap. 2 § bokföringslagen). Det är huvudregeln för den som är bokföringsskyldig, och särskilda regler kan gälla. Ett räkenskapsår som följer kalenderåret och avslutades 2019 ska alltså sparas till och med 2026.\n\nBokföringen i SIE-filen kan granskas redan i kväll på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-10-aiauditor-04-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "typ": "reel",
+      "video": "https://aiauditor.se/media/2026-10-aiauditor-04/film.mp4",
+      "publicera_efter": "2026-12-15T16:00:00+00:00",
+      "text": "Kartongen, listan, stämpeln och lappen. Räkna ut hur länge kvittona ska sparas.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-11-kansliet-01",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "publicera_efter": "2026-11-21T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-11-kansliet-01/sida-01.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-01/sida-02.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-01/sida-03.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-01/sida-04.jpg"
+      ],
+      "text": "Styrelsen bestämmer. Kansliet förbereder avier, påminnelser och bokföring, och styrelsen godkänner.\n\nFöreningens uppgifter förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-11-kansliet-01-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-11-24T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-11-kansliet-01/film.mp4",
+      "text": "Beslutet, kvittot, stämpeln och EU. Fyra sidor om vem som bestämmer.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-11-aiauditor-01",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "publicera_efter": "2026-11-21T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-11-aiauditor-01/sida-01.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-01/sida-02.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-01/sida-03.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-01/sida-04.jpg"
+      ],
+      "text": "Bokföringsnämnden har beslutat ändringar i BFNAR 2017:3 Årsbokslut (juni 2026). De gäller första gången för räkenskapsår som inleds efter den 31 december 2026. Bland annat höjs gränsbeloppet för periodisering till 7 000 kr (punkt 2.4). Kontrollera i regelverket vad som gäller er verksamhet.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-11-aiauditor-01-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-11-24T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-11-aiauditor-01/film.mp4",
+      "text": "Beslutet, gränsen, kassören och stämpeln. Regeln ändras 2027.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-11-kansliet-02",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": true,
+      "publicera_efter": "2026-11-14T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-11-kansliet-02/sida-01.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-02/sida-02.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-02/sida-03.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-02/sida-04.jpg"
+      ],
+      "text": "Avierna ska inte vara en kvällssyssla.\n\nKansliet förbereder avierna ur medlemsregistret. Styrelsen godkänner, vi skickar dem och bokför betalningarna. Den som glömt får en påminnelse, också den efter styrelsens godkännande. Föreningens uppgifter förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-11-kansliet-02-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": true,
+      "typ": "reel",
+      "publicera_efter": "2026-11-17T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-11-kansliet-02/film.mp4",
+      "text": "Pärmen, dagordningen, chatten och stämpeln. Så går en avi till hos Kansliet.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-11-aiauditor-02",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": true,
+      "publicera_efter": "2026-11-14T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-11-aiauditor-02/sida-01.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-02/sida-02.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-02/sida-03.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-02/sida-04.jpg"
+      ],
+      "text": "Kontanta in- och utbetalningar ska bokföras senast påföljande arbetsdag (5 kap. 2 § första stycket bokföringslagen). Kassakontot är 1910: ligger bokföringsdatumet långt efter kvittots datum?\n\nEtt företag vars årliga nettoomsättning normalt är högst tre miljoner kronor får dröja med att bokföra affärshändelserna tills betalning sker (tredje stycket). Kontrollera vad som gäller er.\n\nAI Auditor visar kassaposter som bokförts mer än tre dagar efter betalningen. Ladda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-11-aiauditor-02-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": true,
+      "typ": "reel",
+      "publicera_efter": "2026-11-17T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-11-aiauditor-02/film.mp4",
+      "text": "Kassan, lappen, kvittot och lagrummet. Nästa arbetsdag, inte nästa kvartal.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-11-kansliet-03",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "publicera_efter": "2026-12-19T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-11-kansliet-03/sida-01.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-03/sida-02.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-03/sida-03.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-03/sida-04.jpg"
+      ],
+      "text": "Lagen ändrades i somras. Ingen skickade kort.\n\nSamfällighetslagen (1973:1150) ändrades genom SFS 2026:846, i kraft den 2 juli 2026. Styrelsen beslutar. Kansliet förbereder register, avier, bokföring och handlingar. Föreningens uppgifter förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-11-kansliet-03-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-12-22T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-11-kansliet-03/film.mp4",
+      "text": "Lagen, lappen, kvittot och styrelsen. Fyra sidor om en lagändring i somras.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-11-aiauditor-03",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "publicera_efter": "2026-12-19T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-11-aiauditor-03/sida-01.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-03/sida-02.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-03/sida-03.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-03/sida-04.jpg"
+      ],
+      "text": "Nytt namn på dörren, men än så länge bara ett förslag.\n\nDen 13 november kom ett förslag om att Bokföringsnämnden blir en del av Revisorsinspektionen den 1 januari 2027. Uppgifterna ska vara oförändrade. Det är ett förslag, inte beslutad lag (källa: FAR Online, 13 nov 2026).\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-11-aiauditor-03-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-12-22T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-11-aiauditor-03/film.mp4",
+      "text": "Förslaget, chatten, dagordningen och stämpeln. Ett förslag är inte en regel.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-11-kansliet-04",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "publicera_efter": "2026-12-26T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-11-kansliet-04/sida-01.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-04/sida-02.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-04/sida-03.jpg",
+        "https://aiauditor.se/media/2026-11-kansliet-04/sida-04.jpg"
+      ],
+      "text": "Pärmen går i pension. Kaffet stannar.\n\nKansliet samlar föreningens register, avgifter, avisering, arrenden och bokföring på ett ställe. Uppgifterna förvaras inom EU, med backup. Styrelsen beslutar, Kansliet gör resten. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-11-kansliet-04-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-12-29T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-11-kansliet-04/film.mp4",
+      "text": "Pärmen, chatten, stämpeln och styrelsen. Fyra sidor om vart handlingarna tar vägen.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-11-aiauditor-04",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "publicera_efter": "2026-12-26T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-11-aiauditor-04/sida-01.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-04/sida-02.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-04/sida-03.jpg",
+        "https://aiauditor.se/media/2026-11-aiauditor-04/sida-04.jpg"
+      ],
+      "text": "Tre minuter i dag. Eller en helg i februari.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen stämmer av bokföringen mot bank, skattekonto, moms och bokslut. Den ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-11-aiauditor-04-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2026-12-29T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-11-aiauditor-04/film.mp4",
+      "text": "Tre minuter, ett kvitto, en lapp och revisorn. Kassan som stämde i går.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #bokslut #förening"
+    },
+    {
+      "id": "2026-12-kansliet-01",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "publicera_efter": "2027-01-02T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-12-kansliet-01/sida-01.jpg",
+        "https://aiauditor.se/media/2026-12-kansliet-01/sida-02.jpg",
+        "https://aiauditor.se/media/2026-12-kansliet-01/sida-03.jpg",
+        "https://aiauditor.se/media/2026-12-kansliet-01/sida-04.jpg"
+      ],
+      "text": "Kallelsen. Hur många veckor egentligen?\n\nLag (1973:1150) om förvaltning av samfälligheter anger ingen fast kallelsetid. Stadgarna ska ange hur kallelsen sker och hur lång tid före stämman den senast ska skickas (28 § 9 p). Kallelsen ska ange de ärenden som ska behandlas (47 §). Styrelsen kallar. Kansliet håller i pappren. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-12-kansliet-01-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2027-01-05T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-12-kansliet-01/film.mp4",
+      "text": "Pärmen, paragrafen, dagordningen och lappen. Fyra sidor om kallelsen till stämman.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-12-aiauditor-01",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "publicera_efter": "2027-01-02T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-12-aiauditor-01/sida-01.jpg",
+        "https://aiauditor.se/media/2026-12-aiauditor-01/sida-02.jpg",
+        "https://aiauditor.se/media/2026-12-aiauditor-01/sida-03.jpg",
+        "https://aiauditor.se/media/2026-12-aiauditor-01/sida-04.jpg"
+      ],
+      "text": "Kvittot i skoasken.\n\nFör varje affärshändelse ska det finnas en verifikation (BFL 5 kap. 6 §). Den ska bland annat ange när den sammanställts, när händelsen inträffade, vad den avser, belopp och motpart (5 kap. 7 §). Gäller dig som är bokföringsskyldig. Gå igenom kontoutdraget rad för rad och se att det finns ett underlag till varje händelse.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ser SIE-filen, inte dina underlag, och ersätter inte revisorn. Chatten i bilden är ett påhittat exempel.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #verifikation #förening"
+    },
+    {
+      "id": "2026-12-aiauditor-01-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2027-01-05T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-12-aiauditor-01/film.mp4",
+      "text": "Skoasken, chatten, paragrafen och kontoutdraget. Fyra sidor om verifikationen.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #verifikation #förening"
+    },
+    {
+      "id": "2026-12-kansliet-02",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "publicera_efter": "2027-01-09T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-12-kansliet-02/sida-01.jpg",
+        "https://aiauditor.se/media/2026-12-kansliet-02/sida-02.jpg",
+        "https://aiauditor.se/media/2026-12-kansliet-02/sida-03.jpg",
+        "https://aiauditor.se/media/2026-12-kansliet-02/sida-04.jpg"
+      ],
+      "text": "Arrendet förfaller i oktober. Eller var det november?\n\nKansliet håller registret över arrendeavtalen, förbereder avierna och bokför betalningarna. Styrelsen godkänner innan något skickas. Uppgifterna förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #arrende"
+    },
+    {
+      "id": "2026-12-kansliet-02-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2027-01-12T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-12-kansliet-02/film.mp4",
+      "text": "Pärmen, avin, styrelsemötet och stämpeln. Fyra sidor om arrendeavierna.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #arrende"
+    },
+    {
+      "id": "2026-12-aiauditor-02",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "publicera_efter": "2027-01-09T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-12-aiauditor-02/sida-01.jpg",
+        "https://aiauditor.se/media/2026-12-aiauditor-02/sida-02.jpg",
+        "https://aiauditor.se/media/2026-12-aiauditor-02/sida-03.jpg",
+        "https://aiauditor.se/media/2026-12-aiauditor-02/sida-04.jpg"
+      ],
+      "text": "Ingen kontroll utan källa. Helst en paragraf.\n\nVarje kontroll bygger på en lag, ett allmänt råd eller en vägledning. De 23 källorna bevakas varje natt, och kontrollerna ändras för hand efter genomgång. Källorna finns på aiauditor.se/kallor.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #lagrum #förening"
+    },
+    {
+      "id": "2026-12-aiauditor-02-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2027-01-12T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-12-aiauditor-02/film.mp4",
+      "text": "Lapp, paragraf och stämpel. Fyra sidor om hur kontrollerna hålls aktuella.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #lagrum #förening"
+    },
+    {
+      "id": "2026-12-kansliet-03",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "godkand": false,
+      "publicera_efter": "2027-01-16T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-12-kansliet-03/sida-01.jpg",
+        "https://aiauditor.se/media/2026-12-kansliet-03/sida-02.jpg",
+        "https://aiauditor.se/media/2026-12-kansliet-03/sida-03.jpg",
+        "https://aiauditor.se/media/2026-12-kansliet-03/sida-04.jpg"
+      ],
+      "text": "Vi förbereder. Styrelsen bestämmer.\n\nKansliet håller medlemsregistret, förbereder avierna och bokför betalningarna. Inget skickas förrän styrelsen har sagt ja. Uppgifterna förvaras inom EU, med backup. Mejla kansliet@nordwikpartners.se.\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-12-kansliet-03-film",
+      "kanal": "instagram",
+      "konto": "kansliet",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2027-01-19T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-12-kansliet-03/film.mp4",
+      "text": "Pärmen, chatten, lappen och styrelsen. Fyra sidor om vem som bestämmer.\n\nkansliet@nordwikpartners.se\n\nKansliet drivs av Foodbergs Stockholm AB, org.nr 559518-4457. Powered by Nordwik Partners.\n\n#samfällighet #förening #styrelse"
+    },
+    {
+      "id": "2026-12-aiauditor-03",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "godkand": false,
+      "publicera_efter": "2027-01-16T07:00:00+00:00",
+      "bilder": [
+        "https://aiauditor.se/media/2026-12-aiauditor-03/sida-01.jpg",
+        "https://aiauditor.se/media/2026-12-aiauditor-03/sida-02.jpg",
+        "https://aiauditor.se/media/2026-12-aiauditor-03/sida-03.jpg",
+        "https://aiauditor.se/media/2026-12-aiauditor-03/sida-04.jpg"
+      ],
+      "text": "Sju år. Sedan är det januari.\n\nRäkenskapsinformation ska sparas till och med sjunde året efter det kalenderår då räkenskapsåret avslutades (BFL 7 kap. 2 §). Slutade räkenskapsåret 31 december 2019 är sista dagen 31 december 2026.\n\nLadda upp SIE-filen på aiauditor.se. Gratis, utan konto, och filen lämnar aldrig din dator. Granskningen ersätter inte revisorn.\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #lagrum #förening"
+    },
+    {
+      "id": "2026-12-aiauditor-03-film",
+      "kanal": "instagram",
+      "konto": "aiauditor",
+      "typ": "reel",
+      "godkand": false,
+      "publicera_efter": "2027-01-19T16:00:00+00:00",
+      "video": "https://aiauditor.se/media/2026-12-aiauditor-03/film.mp4",
+      "text": "Pärmen, kvittot, kassören och paragrafen. Fyra sidor om hur länge bokföringen ska sparas.\n\naiauditor.se\n\nAI Auditor drivs av Foodbergs Stockholm AB, org.nr 559518-4457.\n\n#bokföring #lagrum #förening"
+    }
+  ]
 }
